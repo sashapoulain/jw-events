@@ -1,0 +1,11 @@
+# Log ve geçici dosyalar
+*.log
+*.tmp
+
+# Mac/Windows gereksiz dosyalar
+.DS_Store
+Thumbs.db
+
+# Node veya vendor klasörleri (varsa)
+node_modules/
+vendor/
